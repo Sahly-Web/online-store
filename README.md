@@ -15,16 +15,16 @@
 - تصميم متجاوب، وضع ليلي/نهاري، خط Cairo، يحترم تقليل الحركة
 
 ## اعتمادات الصور
-صور المنتجات من مصادر مفتوحة الترخيص (عبر Openverse)، كلها CC0 أو Public Domain أو CC BY:
-- سماعات لاسلكية — `photos/p0.jpg`: "Headphones" by timtak, CC BY. Source: https://www.flickr.com/photos/64015205@N00/46329607
-- ساعة ذكية — `photos/p1.jpg`: "Apple Watch-" by fancycrave1, CC0. Source: https://commons.wikimedia.org/w/index.php?curid=43944598
-- كيبورد ميكانيكي — `photos/p2.jpg`: "2018 Bay Area Mechanical Keyboard Meetup" by Nebulant, CC BY. Source: https://www.flickr.com/photos/47581723@N00/31006251357
-- ماوس ألعاب — `photos/p3.jpg`: "G9's Weight Tuning System" by Erik Charlton, CC BY. Source: https://www.flickr.com/photos/78042080@N00/1077711524
-- سماعة بلوتوث — `photos/p4.jpg`: "Antimi Bluetooth Speaker,FM Radio Player,MP3 Player Stereo P" by shop8447, CC0. Source: https://www.flickr.com/photos/185514373@N06/49063943941
-- سوار رياضي — `photos/p5.jpg`: "Samsung Gear Fit fitness band" by Kārlis Dambrāns, CC BY. Source: https://www.flickr.com/photos/janitors/13467474815
-- موزع USB-C — `photos/p6.jpg`: "VAVA USB C Hub 9-in-1 Adapter with PD Power Delivery, 4K USB" by shop8447, CC0. Source: https://www.flickr.com/photos/185514373@N06/49059915768
-- كاميرا ويب HD — `photos/p7.jpg`: "Webcam" by MShades, CC BY. Source: https://www.flickr.com/photos/23054755@N00/2404442122
-- سماعات أذن — `photos/p8.jpg`: "Smartphone with Earbuds" by Image Catalog, CC0. Source: https://www.flickr.com/photos/132795455@N08/23824234216
-- حامل لابتوب — `photos/p9.jpg`: "MacBook stand" by koitaroh, CC BY. Source: https://www.flickr.com/photos/26293155@N07/4109809862
-- باور بانك — `photos/p10.jpg`: "#Lepow Moonstone akku power bank" by ThomasKohler, CC BY. Source: https://www.flickr.com/photos/28077296@N02/15266648003
-- جراب موبايل — `photos/p11.jpg`: "Best iPhone Case Ever - 80s Cassette Tape" by Chris Breikss, CC BY. Source: https://www.flickr.com/photos/70116881@N00/6733458411
+صور المنتجات مضمنة داخل index.html (data URIs) من مصادر مفتوحة الترخيص (عبر Openverse)، كلها CC0 أو Public Domain أو CC BY:
+- سماعات لاسلكية — (مضمنة): "Headphones" by timtak, CC BY. Source: https://www.flickr.com/photos/64015205@N00/46329607
+- ساعة ذكية — (مضمنة): "Apple Watch-" by fancycrave1, CC0. Source: https://commons.wikimedia.org/w/index.php?curid=43944598
+- كيبورد ميكانيكي — (مضمنة): "2018 Bay Area Mechanical Keyboard Meetup" by Nebulant, CC BY. Source: https://www.flickr.com/photos/47581723@N00/31006251357
+- ماوس ألعاب — (مضمنة): "G9's Weight Tuning System" by Erik Charlton, CC BY. Source: https://www.flickr.com/photos/78042080@N00/1077711524
+- سماعة بلوتوث — (مضمنة): "Antimi Bluetooth Speaker,FM Radio Player,MP3 Player Stereo P" by shop8447, CC0. Source: https://www.flickr.com/photos/185514373@N06/49063943941
+- سوار رياضي — (مضمنة): "Samsung Gear Fit fitness band" by Kārlis Dambrāns, CC BY. Source: https://www.flickr.com/photos/janitors/13467474815
+- موزع USB-C — (مضمنة): "VAVA USB C Hub 9-in-1 Adapter with PD Power Delivery, 4K USB" by shop8447, CC0. Source: https://www.flickr.com/photos/185514373@N06/49059915768
+- كاميرا ويب HD — (مضمنة): "Webcam" by MShades, CC BY. Source: https://www.flickr.com/photos/23054755@N00/2404442122
+- سماعات أذن — (مضمنة): "Smartphone with Earbuds" by Image Catalog, CC0. Source: https://www.flickr.com/photos/132795455@N08/23824234216
+- حامل لابتوب — (مضمنة): "MacBook stand" by koitaroh, CC BY. Source: https://www.flickr.com/photos/26293155@N07/4109809862
+- باور بانك — (مضمنة): "#Lepow Moonstone akku power bank" by ThomasKohler, CC BY. Source: https://www.flickr.com/photos/28077296@N02/15266648003
+- جراب موبايل — (مضمنة): "Best iPhone Case Ever - 80s Cassette Tape" by Chris Breikss, CC BY. Source: https://www.flickr.com/photos/70116881@N00/6733458411
