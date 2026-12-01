@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Online Store | Sahly Web</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Online Store | Sahly Web</title><style>
 :root{--bg:#f4f7fb;--card:#fff;--tx:#0f1b2d;--mut:#64748b;--pri:#0ea5e9;--pri2:#0369a1;--bd:#e2e8f0;--ok:#16a34a;--bad:#dc2626;--sh:0 4px 20px rgba(15,27,45,.08)}
 [data-theme=dark]{--bg:#050d1f;--card:#0d1a33;--tx:#e6f0ff;--mut:#8aa0c0;--bd:#1b2c4d;--sh:0 4px 20px rgba(0,0,0,.4)}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5}
@@ -18,12 +18,12 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px
 footer{text-align:center;color:var(--mut);padding:30px;font-size:13px}
 @media print{header,footer,.noprint{display:none!important}body{background:#fff;color:#000}}
 </style></head><body>
-<header><div class="brand"><i></i><span>Sahly Web</span></div><button id="tt" class="ghost sm" title="Day / night">Day / Night</button></header>
+<div dir="rtl" lang="ar" style="background:#0D3B66;color:#fff;text-align:center;font:600 13px/1.6 Tahoma,Arial,sans-serif;padding:6px 12px">نموذج تجريبي من سهلي ويب — المحتوى والبيانات للعرض فقط · <a href="https://sahly-web.github.io/sahlyweb/" style="color:#9fc6ff">الموقع الرئيسي</a></div><header><div class="brand"><i></i><span>Sahly Web</span></div><button id="tt" class="ghost sm" title="Day / night">Day / Night</button></header>
 <main><h1>Online Store</h1><p class="sub">Search products, filter by category, manage the cart and place an order.</p>
 <div class="row sp"><div class="row"><input id="q" placeholder="Search products..." style="width:240px"><select id="cat" style="width:160px"></select></div><button id="cb">Cart (<span id="cn">0</span>)</button></div><br>
 <div class="grid g3" id="prods"></div>
 <div id="drawer" class="card" style="display:none;position:fixed;right:16px;top:70px;width:min(380px,92vw);max-height:80vh;overflow:auto;z-index:9"><h3>Your cart</h3><div id="items"></div><hr><div class="row sp"><b>Total</b><b id="tot"></b></div>
-<div id="co"><label>Name</label><input id="cn1"><label>Address</label><input id="ca"><p><button id="pay">Place order</button></p></div><div id="done" class="ok"></div></div></main><footer>Built by Sahly Web. Fast, modern websites and web systems.</footer>
+<div id="co"><label>Name</label><input id="cn1"><label>Address</label><input id="ca"><p><button id="pay">Place order</button></p></div><div id="done" class="ok"></div></div></main><footer>Built by Sahly Web. Fast, modern websites and web systems. · <a href="https://sahly-web.github.io/sahlyweb/NOTICE" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">الرخص والاعتمادات</a></footer>
 <script>const K='st_';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const APP='online-store',API='https://script.google.com/macros/s/AKfycbwpT0Amo_Xc-Fg2Ik3J-rYIIhc0HmmiUy5IYveNik9T4Whx3B68ebyV0zc1dE0thWKNbQ/exec',SHEET='https://docs.google.com/spreadsheets/d/1TiupJN7wUZf8nxdXhCn8_xQrHrhWl7zJodMbVUsz5YM/edit';
